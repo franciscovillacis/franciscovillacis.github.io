@@ -25,6 +25,11 @@ Deployment reference: [Astro's GitHub Pages guide](https://docs.astro.build/en/g
 
 ## Analytics
 
+Google Analytics 4 runs alongside GoatCounter. The shared Google tag in
+`public/google-analytics.js` loads only on the public site's origin and covers
+Home, Research, and the standalone visualizer. In the web stream, Enhanced Measurement can
+record outbound arXiv clicks and clicks on the CV PDF.
+
 The shared layout loads GoatCounter in production builds. View the dashboard
 at https://franciscovillacis.goatcounter.com/ while signed in to your account.
 The tracker is omitted during development, and GoatCounter ignores localhost
